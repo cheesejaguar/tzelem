@@ -1,14 +1,14 @@
 # Minimal requirements for Vercel deployment
 # Core web framework
-fastapi==0.115.6
+fastapi==0.165.0
 uvicorn==0.34.0
 
 # Essential dependencies
-pydantic==2.10.6
-pydantic-settings==2.7.1
-python-dotenv==1.0.1
+pydantic==2.14.4
+pydantic-settings==2.16.3
+python-dotenv==1.2.4
 requests>=2.31.0
-aiohttp==3.12.15
+aiohttp==3.14.5
 
 # Lightweight services
 convex==0.6.0
@@ -16,4 +16,4 @@ agentmail>=0.0.53
 
 # Required utilities
 typing-extensions>=4.8.0
-starlette<0.42.0,>=0.40.0
+starlette==1.10.0
